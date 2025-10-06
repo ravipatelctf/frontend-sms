@@ -9,10 +9,10 @@ import Home from "./Home";
 
 export default function App() {
   return (
-    <div>
+    <div className="container py-2">
       <Router>
         <div className="container nav align-items-center justify-content-between">
-          <Link to="/" className="navbar-brand p-0 m-0">School Management System</Link>
+          <Link to="/" className="navbar-brand p-0 m-0 fs-3 fw-bold">School Management System</Link>
         <ul className="navbar nav">
           <li className="nav-item"><Link to="/students" className="nav-link">Students</Link></li>
           <li className="nav-item"><Link to="/classes" className="nav-link">Classes</Link></li>
